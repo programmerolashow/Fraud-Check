@@ -1,0 +1,6 @@
+streamlit
+pyotp
+qrcode[pil]
+Pillow
+bcrypt
+pandas
